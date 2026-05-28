@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "mobile-apps-final",
+    "slug": "mobile-apps-final",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/loreloom-logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/loreloom-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/loreloom-logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/loreloom-logo.png"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
